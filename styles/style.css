@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.font_inter {
+  font-family: "Inter", sans-serif;
+  font-style: normal;
+}
+/* End Universal Style */
+
+/* Shared Class */
+.btn{
+    background-color: #30B868;
+    border-radius: 4px;
+    padding: 12px 16px;
+}
+/* End Shared Class */
+
+.navbar{
+    width: 70%;
+    max-width: 1360px;
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto;
+    padding: 16px 0px;
+    align-items: center;
+}
+.nav_link{
+    display: flex;
+    gap: 32px;
+}
+.nav_link li{
+    list-style: none;
+}
+.nav_link li a{
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    color: black;
+}
+.btn a{
+    text-decoration: none;
+    color: white;
+}
