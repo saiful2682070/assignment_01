@@ -1,23 +1,25 @@
-*{
+* {
     margin: 0;
     padding: 0;
 }
 
 .font_inter {
-  font-family: "Inter", sans-serif;
-  font-style: normal;
+    font-family: "Inter", sans-serif;
+    font-style: normal;
 }
+
 /* End Universal Style */
 
 /* Shared Class */
-.btn{
+.btn {
     background-color: #30B868;
     border-radius: 4px;
     padding: 12px 16px;
 }
+
 /* End Shared Class */
 
-.navbar{
+.navbar {
     width: 70%;
     max-width: 1360px;
     display: flex;
@@ -25,21 +27,101 @@
     margin: 0 auto;
     padding: 16px 0px;
     align-items: center;
+    margin-bottom: 24px;
 }
-.nav_link{
+
+.nav_link {
     display: flex;
     gap: 32px;
 }
-.nav_link li{
+
+.nav_link li {
     list-style: none;
 }
-.nav_link li a{
+
+.nav_link li a {
     text-decoration: none;
     font-size: 16px;
     font-weight: 500;
     color: black;
 }
-.btn a{
+
+.btn a {
     text-decoration: none;
     color: white;
 }
+
+/* End navbar design */
+/* Start Hero section design */
+.hero {
+    background-image: url('../assets/hero-bg.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    max-width: 1920px;
+    height: 674px;
+    text-align: center;
+    margin: 0 auto;
+    margin-bottom: 80px;
+}
+
+.hero_design {
+    width: 70%;
+    max-width: 1360px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 130px 130px 200px;
+}
+.paragraph_title{
+    width: 183px;
+    text-align: center;
+    margin: 0 auto;
+    padding: 8px 12px;
+    background-color: white;
+    border-radius: 25px;
+    margin-bottom: 24px;
+    color: #469165;
+    font-size: 16px;
+    font-weight: 500;
+}
+.hero_title{
+    font-size: 72px;
+    font-weight: 700;
+    color: #469165;
+    margin-bottom: 16px;
+}
+.hero_title .structured{
+    color: white;
+}
+.title_des{
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 24px;
+    color: white;
+    margin-bottom: 32px;
+}
+.hero_button{
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+}
+.hero_button_one{
+    padding: 16px;
+    color: white;
+    background-color: #469165;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 4px;
+}
+.hero_button_two{
+    background: none;
+    box-sizing: border-box;
+    padding: 16px;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    border: 1px solid white;
+    border-radius: 4px;
+}
+/* End Hero Section design */
