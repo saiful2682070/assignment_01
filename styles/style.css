@@ -72,7 +72,8 @@
     text-align: center;
     padding: 130px 130px 200px;
 }
-.paragraph_title{
+
+.paragraph_title {
     width: 183px;
     text-align: center;
     margin: 0 auto;
@@ -84,28 +85,33 @@
     font-size: 16px;
     font-weight: 500;
 }
-.hero_title{
+
+.hero_title {
     font-size: 72px;
     font-weight: 700;
     color: #469165;
     margin-bottom: 16px;
 }
-.hero_title .structured{
+
+.hero_title .structured {
     color: white;
 }
-.title_des{
+
+.title_des {
     font-size: 18px;
     font-weight: 400;
     line-height: 24px;
     color: white;
     margin-bottom: 32px;
 }
-.hero_button{
+
+.hero_button {
     display: flex;
     gap: 16px;
     justify-content: center;
 }
-.hero_button_one{
+
+.hero_button_one {
     padding: 16px;
     color: white;
     background-color: #469165;
@@ -114,7 +120,8 @@
     border: none;
     border-radius: 4px;
 }
-.hero_button_two{
+
+.hero_button_two {
     background: none;
     box-sizing: border-box;
     padding: 16px;
@@ -124,4 +131,62 @@
     border: 1px solid white;
     border-radius: 4px;
 }
+
 /* End Hero Section design */
+/* Start Card section design */
+.card_sec {
+    width: 70%;
+    max-width: 1360px;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.card_header {
+    font-size: 48px;
+    font-weight: 700;
+    color: black;
+    margin-bottom: 16px;
+}
+
+.card_header_des {
+    font-size: 16px;
+    font-weight: 400;
+    color: #627382;
+    margin-bottom: 44px;
+}
+
+.card {
+    display: flex;
+    gap: 24px;
+    margin-bottom: 71px;
+}
+
+.card_single {
+    max-width: 322px;
+    max-height: 300px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 8px 0px rgba(0, 0, 0, 0.06);
+    padding: 24px;
+}
+
+.card_single img {
+    background-color: #F95555;
+    border-radius: 50%;
+    padding: 14px;
+    margin-top: 20px;
+}
+
+.card_single h4 {
+    color: black;
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+.card_single p {
+    margin-bottom: 20px;
+    color: #627382;
+    font-size: 16;
+    font-weight: 400;
+}
+/* End Card Section Design */
