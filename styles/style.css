@@ -190,3 +190,53 @@
     font-weight: 400;
 }
 /* End Card Section Design */
+/* Start Knowledge section */
+.knowledge_section{
+    width: 70%;
+    max-width: 1360px;
+    margin: 0 auto;
+    display: flex;
+    gap: 60px;
+    align-items: center;
+    margin-bottom: 122px;
+}
+.knowledge_photo{
+    width: 600px;
+    height: 600px;
+}
+.knowledge_content{
+
+}
+.knowledge_mono_title{
+    color: #469165;
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 16px;
+}
+.knowledge_title{
+    color: #001931;
+    font-weight: 700;
+    font-size: 48px;
+    margin-bottom: 16px;
+}
+.knowledge_des{
+    color: #627382;
+    font-weight: 400;
+    font-size: 16px;
+    margin-bottom: 40px;
+}
+.knowledge_point{
+    display: flex;
+    gap: 6px;
+    align-items: center;
+}
+.knowledge_point p{
+    color: #001931;
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 16px;
+}
+.knowledge_point img{
+    margin-bottom: 16px;
+}
+/* End Knowledge section */
