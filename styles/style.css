@@ -30,6 +30,10 @@
     margin-bottom: 24px;
 }
 
+.nav_logo{
+    cursor: pointer;
+}
+
 .nav_link {
     display: flex;
     gap: 32px;
@@ -43,7 +47,7 @@
     text-decoration: none;
     font-size: 16px;
     font-weight: 500;
-    color: black;
+    color: #001931;
 }
 
 .btn a {
@@ -119,6 +123,7 @@
     font-weight: 600;
     border: none;
     border-radius: 4px;
+    cursor: pointer;
 }
 
 .hero_button_two {
@@ -130,6 +135,7 @@
     font-weight: 600;
     border: 1px solid white;
     border-radius: 4px;
+    cursor: pointer;
 }
 
 /* End Hero Section design */
@@ -144,7 +150,7 @@
 .card_header {
     font-size: 48px;
     font-weight: 700;
-    color: black;
+    color: #001931;
     margin-bottom: 16px;
 }
 
@@ -177,7 +183,7 @@
 }
 
 .card_single h4 {
-    color: black;
+    color:#001931;
     font-size: 24px;
     font-weight: 600;
     margin-bottom: 16px;
@@ -251,9 +257,6 @@
     text-align: center;
     margin-bottom: 120px;
 }
-.access_content{
-
-}
 .access_content h2{
     font-size: 40px;
     font-weight: 700;
@@ -275,5 +278,58 @@
     margin-bottom: 16px;
     background-color: #30B868;
     border: none;
+    cursor: pointer;
 }
 /* End Access Section design */
+/* Start Footer section design */
+footer{
+    width: 100%;
+    max-width: 1920px;
+    margin: 0 auto;
+    background-color: #001931;
+}
+.footer_area{
+    width: 70%;
+    max-width: 1360px;
+    margin: 0 auto;
+    padding: 120px 120px 30px 120px;
+}
+.footer_area hr{
+    border: 1px solid #E5E7EB;
+    margin-bottom: 30px;
+}
+.copy{
+    color: white;
+    font-weight: 400;
+    font-size: 16px;
+    text-align: center;
+    margin: 0 auto;
+}
+.footer_content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 80px; 
+}
+.footer_links{
+    text-align: center;
+}
+.footer_links h5{
+    margin-bottom: 16px;
+    font-size: 20px;
+    font-weight: 500;
+    color: white;
+}
+.links{
+    display: inline;
+    align-items: center;
+    gap: 16px;
+}
+.links img{
+    width: 20px;
+    height: 20px;
+    background-color: white;
+    border-radius: 50%;
+    padding: 2px;
+    cursor: pointer;
+}
